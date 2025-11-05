@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Grid</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <style>
+    
+        
+        .one,
+        .two,
+        .three {
+            height: 40vh;
+        }
+
+        .one {
+            background-color: black; 
+        }
+
+        .two {
+            background-color: blue; 
+        }
+
+        .three { 
+            background-color: brown; 
+        }
+        
+        
+        
+   
+        /* card styles */
+ 
+        .row .card {
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            
+        }
+
+        .card-img-top {
+            height: 100%;
+            object-fit: contain;
+        }
+
+        
+        .card-body {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column; 
+            justify-content: space-between;
+        }
+        
+        
+        .card-body .btn ,
+        .card-text{
+            margin-top: auto; 
+        }
+        
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        
+        <div class="row">
+            <div class="one col-md-4 col-sm-4 col-4"></div>
+            <div class="two col-md-4 col-sm-4 col-4"></div>
+            <div class="three col-md-4 col-sm-4 col-4"></div>
+        </div>
+
+        <div class="row mt-5">
+            
+            <div class="col-md-3 col-sm-3 col-3">
+                <div class="card">
+                    <img src="assets/images/coding-1294373_1280.png" class="card-img-top" alt="Coding image">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3 col-sm-3 col-3">
+                <div class="card">
+                    <img src="assets/images/user-2517431_1280.png" class="card-img-top" alt="User image">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3 col-sm-3 col-3">
+                <div class="card">
+                    <img src="assets/images/icons-1294545_1280.png" class="card-img-top" alt="Icons image">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-3 col-sm-3 col-3">
+                <div class="card">
+                    <img src="assets/images/user-297330_1280.png" class="card-img-top" alt="User image">
+                    <div class="card-body">
+                        <h5 class="card-title">Card title</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-primary">Go somewhere</a>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+        
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 	
+</body>
+</html>
